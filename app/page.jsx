@@ -11,6 +11,7 @@ import MarqueeBrands from './component/MarqueBrands';
 import { ProjectShowcase } from './component/CoreCapabilities';
 import Projects from './component/Projects';
 import ClientFeedback from './component/ClientFeedback';
+import ContactForm from './component/ContactForm';
 
 export default function Home() {
   const [loading, setLoading] = useState(true);
@@ -34,6 +35,7 @@ export default function Home() {
             <ProjectShowcase />
             <Projects />
             <ClientFeedback />
+            <ContactForm />
           </>
         )}
       </AnimatePresence>
