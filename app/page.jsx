@@ -7,6 +7,10 @@ import Header from './component/Header';
 import VideoBanner from './component/BannerVideo';
 import BrandSection from './component/BrandSection';
 import ExpertiseRotation from './component/ExpertiseRotation';
+import MarqueeBrands from './component/MarqueBrands';
+import { ProjectShowcase } from './component/CoreCapabilities';
+import Projects from './component/Projects';
+import ClientFeedback from './component/ClientFeedback';
 
 export default function Home() {
   const [loading, setLoading] = useState(true);
@@ -26,6 +30,10 @@ export default function Home() {
             <VideoBanner />
             <BrandSection />
             <ExpertiseRotation />
+            <MarqueeBrands />
+            <ProjectShowcase />
+            <Projects />
+            <ClientFeedback />
           </>
         )}
       </AnimatePresence>

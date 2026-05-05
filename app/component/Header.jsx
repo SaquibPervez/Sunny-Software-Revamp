@@ -26,14 +26,14 @@ const Header = () => {
             onClick={() => setIsMenuOpen(true)}
             className="flex items-center gap-2 px-4 py-2 cursor-pointer"
           >
-            <span className="text-sm font-black tracking-widest text-[#292929] hidden md:block">Menu</span>
-            <Menu size={18} className="text-[#292929]" />
+            <span className="text-sm font-black tracking-widest text-black hidden md:block">Menu</span>
+            <Menu size={18} className="text-black" />
           </motion.button>
 
           <button className="group flex items-center gap-3 pl-6 pr-2 py-2 rounded-full cursor-pointer">
-            <span className="text-sm font-black tracking-widest text-[#292929]">Let's Talk</span>
+            <span className="text-sm font-black tracking-widest text-black">Let's Talk</span>
             <div className="w-8 h-8 rounded-full flex items-center justify-center border border-gray-900 group-hover:rotate-45 transition-transform">
-              <ArrowDownRight size={20} />
+              <ArrowDownRight size={20} className='text-black' />
             </div>
           </button>
         </div>
