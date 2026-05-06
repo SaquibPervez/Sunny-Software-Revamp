@@ -39,6 +39,10 @@ const MarqueeBrands = () => {
         "/stack-logos/post.png",
         "/stack-logos/framer.png",
         "/stack-logos/node.png",
+        "/stack-logos/shopify.png",
+        "/stack-logos/webflow.png",
+        "/stack-logos/wix.png",
+        '/stack-logos/wordpress.png',
     ];
 
     return (

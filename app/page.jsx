@@ -12,6 +12,8 @@ import { ProjectShowcase } from './component/CoreCapabilities';
 import Projects from './component/Projects';
 import ClientFeedback from './component/ClientFeedback';
 import ContactForm from './component/ContactForm';
+import CTA from './component/CTA';
+import Footer from './component/Footer';
 
 export default function Home() {
   const [loading, setLoading] = useState(true);
@@ -36,6 +38,8 @@ export default function Home() {
             <Projects />
             <ClientFeedback />
             <ContactForm />
+            <CTA />
+            <Footer />
           </>
         )}
       </AnimatePresence>

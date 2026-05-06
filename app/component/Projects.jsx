@@ -35,7 +35,7 @@ const Projects = () => {
   });
 
   return (
-    <div ref={containerRef} className="relative h-[300vh] bg-[#292929]">
+    <div id="works" ref={containerRef} className="relative h-[300vh] bg-[#292929]">
       <div className="sticky top-0 h-screen w-full overflow-hidden">
         
         {/* Main Grid Container */}
@@ -93,9 +93,20 @@ const Projects = () => {
               </div>
 
               {/* CENTERED BUTTON ON TOP OF IMAGE */}
-              <button className="absolute -bottom-2 z-30 w-20 h-20 md:w-22 md:h-22 rounded-full border border-white flex items-center justify-center cursor-pointer">
+              {/* <button className="absolute -bottom-2 z-30 w-20 h-20 md:w-22 md:h-22 rounded-full border border-white flex items-center justify-center cursor-pointer">
                   <MoveDownRight className="text-white w-10 h-10 group-hover:rotate-45 transition-transform duration-300" />
-              </button>
+              </button> */}
+              <motion.button
+                          initial={{ opacity: 0, scale: 0.6, y: 20 }}
+                          animate={{ opacity: 1, scale: 1, y: 0 }}
+                          whileHover={{ scale: 1.1, rotate: -10 }}
+                          whileTap={{ scale: 0.95 }}
+                          style={{ transform: "translateZ(80px)" }}
+                          transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+                          className="absolute -bottom-2 z-30 w-20 h-20 md:w-22 md:h-22 rounded-full border border-white flex items-center justify-center cursor-pointer"
+                        >
+                          <ArrowDownRight size={50} className="text-white" />
+                        </motion.button>
           </div>
 
           {/* RIGHT: DESCRIPTION (Cols 9-12) */}

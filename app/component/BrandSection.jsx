@@ -30,6 +30,7 @@ const BrandSection = () => {
 
   return (
     <motion.section 
+    id="agency"
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, margin: "-100px" }}

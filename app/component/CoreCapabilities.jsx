@@ -66,6 +66,7 @@ export function ProjectShowcase() {
 
   return (
     <section 
+    id="capabilities"
       ref={containerRef} 
       onMouseMove={handleMouseMove} 
       className="relative max-w-7xl mx-auto px-6 py-22 font-gilroy overflow-hidden"

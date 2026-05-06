@@ -54,11 +54,11 @@ const ProfessionalLoader = ({ onComplete }) => {
       <div className="absolute bottom-12 right-12 flex flex-col items-end">
         <div className="flex items-baseline gap-1">
           <motion.span 
-            className="text-8xl font-black text-[var(--text-primary)] tracking-tighter "
+            className="text-9xl font-black text-[var(--text-primary)] tracking-tighter "
           >
             {progress}
           </motion.span>
-          <span className="text-3xl font-bold text-[var(--text-secondary)] font-quantify">%</span>
+          <span className="text-5xl font-bold text-[var(--text-secondary)] font-quantify">%</span>
         </div>
       </div>
     </div>
