@@ -17,7 +17,7 @@ const ContactForm = () => {
   };
 
   return (
-    <section className="bg-[#0a0a0a] flex items-center justify-center px-6 py-12 font-gilroy">
+    <section className="bg-[#0a0a0a] flex items-center justify-center px-6 py-20 font-gilroy">
       <div className="relative max-w-5xl w-full h-[650px] rounded-[3.5rem] overflow-hidden shadow-[0_0_50px_rgba(0,0,0,0.5)]">
 
         {/* --- BACKGROUND LAYER --- */}
@@ -95,17 +95,17 @@ const ContactForm = () => {
 
                 {/* Submit */}
                 <div className="flex items-center gap-5 pt-4">
-                   <motion.button
-                          initial={{ opacity: 0, scale: 0.6, y: 20 }}
-                          animate={{ opacity: 1, scale: 1, y: 0 }}
-                          whileHover={{ scale: 1.1, rotate: -10 }}
-                          whileTap={{ scale: 0.95 }}
-                          style={{ transform: "translateZ(80px)" }}
-                          transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-                          className="w-20 h-20 md:w-20 md:h-20 rounded-full border border-white flex items-center justify-center cursor-pointer"
-                        >
-                          <ArrowDownRight size={40} strokeWidth={1.4} className="text-white" />
-                        </motion.button>
+                  <motion.button
+                    initial={{ opacity: 0, scale: 0.6, y: 20 }}
+                    animate={{ opacity: 1, scale: 1, y: 0 }}
+                    whileHover={{ scale: 1.1, rotate: -10 }}
+                    whileTap={{ scale: 0.95 }}
+                    style={{ transform: "translateZ(80px)" }}
+                    transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+                    className="w-20 h-20 md:w-20 md:h-20 rounded-full border border-white flex items-center justify-center cursor-pointer"
+                  >
+                    <ArrowDownRight size={40} strokeWidth={1.4} className="text-white" />
+                  </motion.button>
 
                   <div className="text-white">
                     <p className="text-lg font-bold uppercase font-quantify tracking-wider">

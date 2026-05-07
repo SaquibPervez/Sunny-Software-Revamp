@@ -2,7 +2,6 @@
 import React, { useState } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import HeroSection from './component/HeroSection';
-import ProfessionalLoader from './component/Loader';
 import Header from './component/Header';
 import VideoBanner from './component/BannerVideo';
 import BrandSection from './component/BrandSection';
@@ -14,6 +13,7 @@ import ClientFeedback from './component/ClientFeedback';
 import ContactForm from './component/ContactForm';
 import CTA from './component/CTA';
 import Footer from './component/Footer';
+import ImageLoader from './component/ImagesLoader';
 
 export default function Home() {
   const [loading, setLoading] = useState(true);
@@ -22,7 +22,7 @@ export default function Home() {
     <main>
       <AnimatePresence mode="wait">
         {loading ? (
-          <ProfessionalLoader 
+          <ImageLoader
             key="loader" 
             onComplete={() => setLoading(false)} 
           />
