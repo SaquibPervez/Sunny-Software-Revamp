@@ -1,0 +1,98 @@
+'use client';
+
+import Image from 'next/image';
+import { motion } from 'framer-motion';
+import { MoveDownRight } from 'lucide-react';
+import { homeCopy } from '@/data/home';
+import { EASE_EDITORIAL } from '@/lib/motion';
+
+export function HeroSection() {
+  const { hero } = homeCopy;
+
+  const container = {
+    hidden: { opacity: 0 },
+    visible: {
+      opacity: 1,
+      transition: { staggerChildren: 0.15, delayChildren: 0.2 },
+    },
+  };
+
+  const item = {
+    hidden: { opacity: 0, y: 40 },
+    visible: { opacity: 1, y: 0, transition: { duration: 1.0, ease: EASE_EDITORIAL } },
+  };
+
+  return (
+    <motion.section
+      id="hero"
+      initial="hidden"
+      animate="visible"
+      variants={container}
+      className="min-h-screen flex flex-col items-center justify-center px-6 lg:px-20 bg-[var(--bg-primary)] text-center overflow-hidden relative"
+    >
+      <div className="max-w-6xl flex flex-col items-center font-primary pt-28">
+        {/* Heading with embedded crisp project mockups - Centered */}
+        <motion.h1
+          variants={item}
+          className="text-5xl md:text-7xl font-semi-bold text-[var(--text-primary)] tracking-wide flex flex-wrap justify-center items-center gap-x-4 gap-y-2"
+        >
+          <span>{hero.lineStart}</span>
+          <motion.span
+            whileHover={{ scale: 1.05 }}
+            className="relative w-20 h-14 md:w-36 md:h-22 rounded-md overflow-hidden shadow-md inline-block shrink-0"
+          >
+            <Image
+              src={hero.leftPillImage}
+              alt={hero.leftPillAlt}
+              fill
+              quality={95}
+              sizes="(max-width: 768px) 220px, 420px"
+              priority
+              className="object-cover"
+            />
+          </motion.span>
+          <span>{hero.lineMiddle}</span>
+          <motion.span
+            whileHover={{ scale: 1.05 }}
+            className="relative w-20 h-14 md:w-36 md:h-22 rounded-md overflow-hidden shadow-md inline-block shrink-0"
+          >
+            <Image
+              src={hero.rightPillImage}
+              alt={hero.rightPillAlt}
+              fill
+              quality={95}
+              sizes="(max-width: 768px) 220px, 420px"
+              priority
+              className="object-cover"
+            />
+          </motion.span>
+          <span>{hero.lineEnd}</span>
+        </motion.h1>
+
+        {/* Description & Scroll Button - Right-aligned just like original */}
+        <div className="flex flex-col justify-end items-end w-full mt-6">
+          <motion.p
+            variants={item}
+            className="text-lg md:text-[1.09rem] text-[var(--text-primary)] font-semibold max-w-sm leading-relaxed font-gilroy text-start"
+          >
+            {hero.subheadline}
+          </motion.p>
+
+          <motion.button
+            type="button"
+            aria-label="Scroll down to explore Sunny Software"
+            onClick={() => window.scrollTo({ top: window.innerHeight, behavior: 'smooth' })}
+            initial={{ opacity: 0, scale: 0.6, y: 20 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            whileHover={{ scale: 1.1, rotate: -10 }}
+            whileTap={{ scale: 0.95 }}
+            transition={{ duration: 0.5, ease: EASE_EDITORIAL }}
+            className="cursor-pointer mt-8 md:mr-50 w-26 h-26 rounded-full flex items-center justify-center border-2 border-[#292929] z-20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#292929]"
+          >
+            <MoveDownRight size={44} className="text-[#292929] font-normal stroke-1" aria-hidden="true" />
+          </motion.button>
+        </div>
+      </div>
+    </motion.section>
+  );
+}

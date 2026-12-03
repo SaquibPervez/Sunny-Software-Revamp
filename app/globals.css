@@ -1,22 +1,60 @@
 @import "tailwindcss";
 
+@theme {
+  --color-surface-light: #eff0ec;
+  --color-surface-soft: #f3f4f1;
+  --color-surface-dark: #292929;
+  --color-surface-navy: #0b0f19;
+  --color-surface-band: #d7dcdf;
+
+  --color-ink-primary: #242424;
+  --color-ink-secondary: #415a77;
+  --color-ink-muted: #778da9;
+  --color-accent-sky: #5caee0;
+
+  --font-primary: var(--font-cottage), sans-serif;
+  --font-gilroy: var(--font-gilroy), sans-serif;
+}
+
+:root {
+  --text-primary: #242424;
+  --text-secondary: #778da9;
+  --bg-primary: #eff0ec;
+  --bg-secondary: #292929;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
 
 body {
   background-color: var(--bg-primary);
   color: var(--text-primary);
-
-}
-:root {
-  --text-primary: #242424;
-  --text-secondary: #778DA9;
-  --bg-primary: #EFF0EC;
-  --bg-secondary: #1E1E1E;
+  overflow-x: hidden;
 }
 
-.font-quantify {
-  font-family: 'Quantify', sans-serif;
+section[id],
+div[id] {
+  scroll-margin-top: 5rem;
+}
+
+::selection {
+  background-color: #5caee0;
+  color: #0b0f19;
+}
+
+.font-primary {
+  font-family: var(--font-cottage), sans-serif;
 }
 
 .font-gilroy {
-  font-family: 'Gilroy', sans-serif;
+  font-family: var(--font-gilroy), sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
