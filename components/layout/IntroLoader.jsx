@@ -36,16 +36,16 @@ export function IntroLoader({ onComplete }) {
                 delay: cfg.delay,
                 ease,
               }}
-              className="absolute -left-18 top-40"
+              className="absolute -left-10 sm:-left-16 lg:-left-18 top-24 sm:top-32 lg:top-40"
               style={{ zIndex: cfg.zIndex }}
             >
-              <div className="relative w-[880px] h-[500px] rotate-[-6deg] rounded-2xl overflow-hidden shadow-2xl">
+              <div className="relative w-[84vw] h-[52vw] sm:w-[70vw] sm:h-[42vw] lg:w-[880px] lg:h-[500px] rotate-[-6deg] rounded-2xl overflow-hidden shadow-2xl">
                 <Image
                   src={img.src}
                   alt={img.alt}
                   fill
                   quality={95}
-                  sizes="880px"
+                  sizes="(max-width: 1024px) 84vw, 880px"
                   priority
                   className="object-cover"
                 />
@@ -54,7 +54,7 @@ export function IntroLoader({ onComplete }) {
           );
         })}
 
-        {/* RIGHT IMAGES (exact original -right-12 top-75 -translate-y-1/2, 900x500, rotate-[3.5deg]) */}
+        {/* RIGHT IMAGES (exact original on desktop; scaled proportionally on mobile) */}
         {rightImages.map((img, i) => {
           const cfg = rightConfigs[i];
           return (
@@ -67,16 +67,16 @@ export function IntroLoader({ onComplete }) {
                 delay: cfg.delay,
                 ease,
               }}
-              className="absolute -right-12 top-75 -translate-y-1/2"
+              className="absolute -right-8 sm:-right-12 top-[62%] sm:top-[58%] lg:top-75 -translate-y-1/2"
               style={{ zIndex: cfg.zIndex }}
             >
-              <div className="relative w-[900px] h-[500px] rotate-[3.5deg] rounded-2xl overflow-hidden shadow-2xl">
+              <div className="relative w-[84vw] h-[52vw] sm:w-[70vw] sm:h-[42vw] lg:w-[900px] lg:h-[500px] rotate-[3.5deg] rounded-2xl overflow-hidden shadow-2xl">
                 <Image
                   src={img.src}
                   alt={img.alt}
                   fill
                   quality={95}
-                  sizes="900px"
+                  sizes="(max-width: 1024px) 84vw, 900px"
                   priority
                   className="object-cover"
                 />
@@ -86,7 +86,7 @@ export function IntroLoader({ onComplete }) {
         })}
       </div>
 
-      <motion.div className="absolute bottom-5 right-5 w-full max-w-lg h-1 bg-[#0D1B2A] rounded-full overflow-hidden z-50">
+      <motion.div className="absolute bottom-5 left-5 right-5 sm:left-auto sm:right-5 sm:w-full max-w-lg h-1 bg-[#0D1B2A] rounded-full overflow-hidden z-50">
         <motion.div
           className="h-full bg-[#EFF0EC] rounded-full"
           initial={{ width: '0%' }}

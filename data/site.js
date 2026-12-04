@@ -13,22 +13,22 @@ export const siteConfig = {
     address: "50 Meridian Street #456",
   },
   navLinks: [
-    { label: "The Company", href: "#agency" },
-    { label: "Core Capabilities", href: "#capabilities" },
-    { label: "Signature Works", href: "#works" },
-    { label: "Client Reviews", href: "#reviews" },
-    { label: "Let's Talk", href: "#contact" },
+    { label: "The Company", href: "/#agency" },
+    { label: "Core Capabilities", href: "/#capabilities" },
+    { label: "Signature Works", href: "/#works" },
+    { label: "Client Reviews", href: "/#reviews" },
+    { label: "Let's Talk", href: "/#contact" },
   ],
   footerExploreLinks: [
-    { label: "The Company", href: "#agency" },
-    { label: "Core Capabilities", href: "#capabilities" },
-    { label: "Signature Works", href: "#works" },
-    { label: "Client Reviews", href: "#reviews" },
+    { label: "The Company", href: "/#agency" },
+    { label: "Core Capabilities", href: "/#capabilities" },
+    { label: "Signature Works", href: "/#works" },
+    { label: "Client Reviews", href: "/#reviews" },
   ],
   footerCompanyLinks: [
     { label: "About Us", href: "https://sunnysoftwareinc.com/about-us" },
     { label: "Healthcare", href: "https://sunnysoftwareinc.com/healthcare-solutions" },
-    { label: "Contact", href: "#contact" },
+    { label: "Contact", href: "/#contact" },
   ],
   socials: [
     {
@@ -45,7 +45,7 @@ export const siteConfig = {
     },
   ],
   legalLinks: [
-    { label: "Privacy Policy", href: "https://sunnysoftwareinc.com/private-policy" },
-    { label: "Terms of Service", href: "https://sunnysoftwareinc.com/term-and-conditions" },
+    { label: "Privacy Policy", href: "/privacy-policy" },
+    { label: "Terms & Conditions", href: "/terms-and-conditions" },
   ],
 };

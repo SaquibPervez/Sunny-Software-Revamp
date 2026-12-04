@@ -9,17 +9,17 @@ export function CTA() {
   const { cta } = homeCopy;
 
   return (
-    <section className="min-h-[75vh] bg-[#f3f4f1] flex flex-col items-center justify-center px-6 text-center font-gilroy">
+    <section className="min-h-[55vh] sm:min-h-[75vh] bg-[#f3f4f1] flex flex-col items-center justify-center px-5 sm:px-6 py-16 text-center font-gilroy">
       <motion.div
         variants={staggerContainer}
         initial="hidden"
         whileInView="visible"
         viewport={VIEWPORT_ONCE}
-        className="max-w-4xl space-y-6"
+        className="max-w-4xl space-y-5 sm:space-y-6"
       >
         <motion.h2
           variants={fadeUpItem}
-          className="text-5xl md:text-7xl font-normal text-[#415A77] font-primary tracking-wider leading-tight"
+          className="text-4xl sm:text-5xl md:text-7xl font-normal text-[#415A77] font-primary tracking-wider leading-tight"
         >
           {cta.titleLine1} <br />
           {cta.titleLine2}
@@ -27,7 +27,7 @@ export function CTA() {
 
         <motion.p
           variants={fadeUpItem}
-          className="text-[#292929] text-lg md:text-xl font-semibold max-w-lg mx-auto leading-relaxed"
+          className="text-[#292929] text-base sm:text-lg md:text-xl font-semibold max-w-lg mx-auto leading-relaxed"
         >
           {cta.subtitle}
         </motion.p>

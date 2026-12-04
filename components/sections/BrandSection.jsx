@@ -24,7 +24,7 @@ export function BrandSection() {
       viewport={VIEWPORT_ONCE}
       variants={staggerContainer}
       onMouseMove={handleMouseMove}
-      className="px-6 py-24 lg:px-20 lg:py-40 min-h-screen flex items-center relative"
+      className="px-6 py-16 sm:py-24 lg:px-20 lg:py-40 md:min-h-screen flex items-center relative"
     >
       {/* Floating High-Res Project Preview */}
       <AnimatePresence>
@@ -55,12 +55,12 @@ export function BrandSection() {
         )}
       </AnimatePresence>
 
-      <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-y-20">
+      <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-y-12 lg:gap-y-20">
         {/* Left Side: CTA */}
-        <motion.div variants={fadeUpItem} className="lg:col-span-3 flex items-end">
+        <motion.div variants={fadeUpItem} className="lg:col-span-3 flex items-end order-2 lg:order-1">
           <a
             href="#capabilities"
-            className="group flex items-center gap-3 pl-2 lg:pl-10 pr-2 rounded-full cursor-pointer font-gilroy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#292929]"
+            className="group flex items-center gap-3 pl-0 lg:pl-10 pr-2 rounded-full cursor-pointer font-gilroy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#292929]"
           >
             <span className="text-md font-semibold tracking-widest text-[#292929]">
               {manifesto.ctaLabel}
@@ -72,18 +72,18 @@ export function BrandSection() {
         </motion.div>
 
         {/* Center/Right Side: Copy */}
-        <div className="lg:col-span-9 flex flex-col gap-10">
+        <div className="lg:col-span-9 flex flex-col gap-8 sm:gap-10 order-1 lg:order-2">
           <motion.p
             variants={fadeUpItem}
-            className="text-xl font-semibold text-[#292929] max-w-xs self-end text-right lg:text-left font-gilroy"
+            className="text-base sm:text-xl font-semibold text-[#292929] max-w-xs lg:self-end text-left font-gilroy"
           >
             {manifesto.eyebrowCopy}
           </motion.p>
 
-          <div className="flex flex-col gap-10">
+          <div className="flex flex-col gap-8 sm:gap-10">
             <motion.h2
               variants={fadeUpItem}
-              className="text-4xl md:text-5xl font-normal text-[#292929] leading-[1.1] max-w-3xl font-primary"
+              className="text-3xl sm:text-4xl md:text-5xl font-normal text-[#292929] leading-[1.15] md:leading-[1.1] max-w-3xl font-primary"
             >
               {manifesto.firstHeadlinePrefix}{' '}
               <span
@@ -103,7 +103,7 @@ export function BrandSection() {
 
             <motion.h3
               variants={fadeUpItem}
-              className="text-4xl md:text-5xl font-normal text-[#292929] leading-[1.1] max-w-3xl font-primary"
+              className="text-3xl sm:text-4xl md:text-5xl font-normal text-[#292929] leading-[1.15] md:leading-[1.1] max-w-3xl font-primary"
             >
               {manifesto.secondHeadlinePrefix}{' '}
               <span

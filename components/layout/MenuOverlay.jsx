@@ -2,6 +2,8 @@
 
 import { useEffect } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
 import { GoArrowDownLeft } from 'react-icons/go';
 import { siteConfig } from '@/data/site';
@@ -22,6 +24,7 @@ const SLIDE_VARIANTS = {
 };
 
 export function MenuOverlay({ onClose }) {
+  const pathname = usePathname();
   const x = useMotionValue(0);
   const y = useMotionValue(0);
   const mouseXSpring = useSpring(x);
@@ -50,12 +53,17 @@ export function MenuOverlay({ onClose }) {
   };
 
   const handleNavigate = (e, href) => {
-    if (!href.startsWith('#')) return;
-    e.preventDefault();
+    const hashIndex = href.indexOf('#');
+    if (pathname === '/' && hashIndex !== -1) {
+      e.preventDefault();
+      const targetId = href.slice(hashIndex);
+      onClose();
+      setTimeout(() => {
+        document.querySelector(targetId)?.scrollIntoView({ behavior: 'smooth' });
+      }, 200);
+      return;
+    }
     onClose();
-    setTimeout(() => {
-      document.querySelector(href)?.scrollIntoView({ behavior: 'smooth' });
-    }, 200);
   };
 
   return (
@@ -69,7 +77,7 @@ export function MenuOverlay({ onClose }) {
       exit="exit"
       className="fixed inset-0 z-[200] bg-[#292929] text-white flex flex-col px-6 lg:px-18 overscroll-contain overflow-y-auto"
     >
-      <div className="flex-grow grid grid-cols-1 lg:grid-cols-2 gap-2 items-start pt-20">
+      <div className="flex-grow grid grid-cols-1 lg:grid-cols-2 gap-2 items-start pt-10 pb-28 lg:pt-20 lg:pb-8">
         {/* LEFT SIDE: Image with Tilt */}
         <div className="hidden lg:flex flex-col gap-8">
           <motion.div
@@ -147,13 +155,13 @@ export function MenuOverlay({ onClose }) {
               }}
               className="group cursor-pointer"
             >
-              <a
+              <Link
                 href={item.href}
                 onClick={(e) => handleNavigate(e, item.href)}
-                className="block text-5xl sm:text-6xl lg:text-[4.8rem] font-normal tracking-wider group-hover:italic font-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white rounded"
+                className="block text-4xl sm:text-6xl lg:text-[4.8rem] font-normal tracking-wider group-hover:italic font-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white rounded"
               >
                 {item.label}
-              </a>
+              </Link>
             </motion.div>
           ))}
         </nav>
@@ -170,7 +178,7 @@ export function MenuOverlay({ onClose }) {
           surface="dark"
           width={230}
           height={75}
-          className="absolute bottom-6 left-6 object-contain"
+          className="absolute bottom-6 left-6 w-[140px] sm:w-[200px] lg:w-[230px] h-auto object-contain"
         />
       </motion.div>
     </motion.div>

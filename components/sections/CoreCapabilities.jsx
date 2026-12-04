@@ -46,28 +46,28 @@ export function CoreCapabilities() {
   return (
     <section
       id="capabilities"
-      className="relative max-w-7xl mx-auto px-6 py-24 font-gilroy overflow-visible"
+      className="relative max-w-7xl mx-auto px-5 sm:px-6 py-16 sm:py-24 font-gilroy overflow-visible"
     >
       <motion.div
-        className="mb-12 text-center flex justify-end"
+        className="mb-8 sm:mb-12 text-center flex justify-start sm:justify-end"
         initial={{ opacity: 0, x: 80 }}
         whileInView={{ opacity: 1, x: 0 }}
         transition={{ duration: 0.8, ease: 'easeOut' }}
         viewport={VIEWPORT_ONCE}
       >
-        <p className="text-lg text-[#292929] max-w-xs font-semibold text-start">
+        <p className="text-base sm:text-lg text-[#292929] max-w-xs font-semibold text-start">
           {capabilitiesIntro}
         </p>
       </motion.div>
 
       <motion.div
-        className="mb-12 text-center flex justify-center"
+        className="mb-8 sm:mb-12 text-center flex justify-center"
         initial={{ opacity: 0, y: 60 }}
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, delay: 0.2, ease: 'easeOut' }}
         viewport={VIEWPORT_ONCE}
       >
-        <h2 className="text-[3.75rem] text-[#415A77] font-normal tracking-wide font-primary">
+        <h2 className="text-4xl sm:text-5xl md:text-[3.75rem] text-[#415A77] font-normal tracking-wide font-primary">
           Core Capabilities
         </h2>
       </motion.div>
@@ -112,10 +112,10 @@ export function CoreCapabilities() {
           <div
             key={item.title}
             onMouseEnter={(e) => handleRowEnter(index, e)}
-            className="group relative py-4 cursor-pointer transition-colors duration-300"
+            className="group relative py-3 sm:py-4 cursor-pointer transition-colors duration-300"
           >
             <div className="flex items-center justify-center">
-              <h3 className="text-4xl md:text-5xl font-medium tracking-tight text-[#B6BBBB] group-hover:text-[#292929] transition-colors font-primary text-center">
+              <h3 className="text-2xl sm:text-4xl md:text-5xl font-medium tracking-tight text-[#B6BBBB] group-hover:text-[#292929] transition-colors font-primary text-center">
                 {item.title}
               </h3>
             </div>
