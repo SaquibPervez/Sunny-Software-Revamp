@@ -11,6 +11,12 @@ export default function sitemap() {
       priority: 1,
     },
     {
+      url: `${siteConfig.url}/about-us`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.6,
+    },
+    {
       url: `${siteConfig.url}/privacy-policy`,
       lastModified,
       changeFrequency: 'yearly',

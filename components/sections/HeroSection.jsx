@@ -1,19 +1,28 @@
 'use client';
 
 import Image from 'next/image';
-import { motion } from 'framer-motion';
+import { motion, useReducedMotion } from 'framer-motion';
 import { MoveDownRight } from 'lucide-react';
 import { homeCopy } from '@/data/home';
-import { EASE_EDITORIAL } from '@/lib/motion';
+import { EASE_EDITORIAL, ROLL_DURATION, ROLL_EASE } from '@/lib/motion';
 
 export function HeroSection() {
   const { hero } = homeCopy;
+  const shouldReduceMotion = useReducedMotion();
 
   const container = {
-    hidden: { opacity: 0 },
+    // Second half of the loading screen: the hero starts parked just below
+    // the viewport and rolls up in sync with the loader lifting off, so
+    // the entire screen moves as one continuous sheet.
+    hidden: { y: shouldReduceMotion ? 0 : '100dvh' },
     visible: {
-      opacity: 1,
-      transition: { staggerChildren: 0.15, delayChildren: 0.2 },
+      y: 0,
+      transition: {
+        duration: shouldReduceMotion ? 0 : ROLL_DURATION,
+        ease: ROLL_EASE,
+        staggerChildren: 0.15,
+        delayChildren: shouldReduceMotion ? 0 : 0.8,
+      },
     },
   };
 
@@ -34,7 +43,7 @@ export function HeroSection() {
         {/* Heading with embedded crisp project mockups - Centered */}
         <motion.h1
           variants={item}
-          className="text-4xl sm:text-5xl md:text-7xl font-semi-bold text-[var(--text-primary)] tracking-wide flex flex-wrap justify-center items-center gap-x-2.5 sm:gap-x-4 gap-y-2.5 sm:gap-y-2 leading-[1.15]"
+          className="text-4xl sm:text-5xl md:text-7xl font-semi-bold text-[var(--text-primary)] tracking-tight flex flex-wrap justify-center items-center gap-x-2.5 sm:gap-x-4 gap-y-2.5 sm:gap-y-2 leading-[1.15]"
         >
           <span>{hero.lineStart}</span>
           <motion.span
@@ -52,6 +61,7 @@ export function HeroSection() {
             />
           </motion.span>
           <span>{hero.lineMiddle}</span>
+          <span>{hero.lineEnd}</span>
           <motion.span
             whileHover={{ scale: 1.05 }}
             className="relative w-16 h-11 sm:w-20 sm:h-14 md:w-36 md:h-22 rounded-md overflow-hidden shadow-md inline-block shrink-0"
@@ -66,11 +76,10 @@ export function HeroSection() {
               className="object-cover"
             />
           </motion.span>
-          <span>{hero.lineEnd}</span>
         </motion.h1>
 
         {/* Description & Scroll Button - Right-aligned just like original */}
-        <div className="flex flex-col justify-end items-start sm:items-end w-full mt-8 sm:mt-6">
+        <div className="flex flex-col justify-end items-start sm:items-end w-full mt-4 sm:mt-5">
           <motion.p
             variants={item}
             className="text-base sm:text-lg md:text-[1.09rem] text-[var(--text-primary)] font-semibold max-w-sm leading-relaxed font-gilroy text-start"

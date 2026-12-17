@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { motion, useScroll, useTransform, useSpring } from 'framer-motion';
 import { partnerLogos, techStackLogos } from '@/data/partners';
 
-function MarqueeBand({ items, x, rotationClass, blendLogos = false }) {
+function MarqueeBand({ items, x, rotationClass }) {
   return (
     <div className={`w-[115%] bg-[#D7DCDF] overflow-hidden py-3 sm:py-4 ${rotationClass}`}>
       <motion.div
@@ -26,7 +26,7 @@ function MarqueeBand({ items, x, rotationClass, blendLogos = false }) {
                   fill
                   quality={95}
                   sizes="(max-width: 768px) 160px, 200px"
-                  className={`object-contain ${blendLogos ? 'mix-blend-multiply' : ''}`}
+                  className="object-contain"
                   priority={copyIndex === 0}
                 />
               </div>
@@ -59,13 +59,12 @@ export function MarqueeBrands() {
     <section
       ref={containerRef}
       aria-label="Trusted partners and engineering stack"
-      className="mt-8 sm:mt-20 overflow-hidden flex flex-col items-center justify-center gap-14 sm:gap-24 py-12 sm:py-20"
+      className="mt-8 sm:mt-20 overflow-hidden flex flex-col items-center justify-center gap-16 sm:gap-20 md:gap-[11vw] py-12 sm:py-20"
     >
       <MarqueeBand
         items={partnerLogos}
         x={x1}
         rotationClass="rotate-[-4deg]"
-        blendLogos
       />
       <MarqueeBand
         items={techStackLogos}

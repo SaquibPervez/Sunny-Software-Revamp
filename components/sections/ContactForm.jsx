@@ -6,7 +6,7 @@ import { motion } from 'framer-motion';
 import { ArrowDownRight } from 'lucide-react';
 import { siteConfig } from '@/data/site';
 import { UnderlinedField } from '@/components/ui/UnderlinedField';
-import { EASE_EDITORIAL } from '@/lib/motion';
+import { EASE_EDITORIAL, VIEWPORT_ONCE } from '@/lib/motion';
 
 export function ContactForm() {
   const [name, setName] = useState('');
@@ -35,7 +35,7 @@ export function ContactForm() {
         {/* Clear, Crisp Background Layer matching section dark tone */}
         <div className="absolute inset-0 z-0 bg-[#292929]">
           <Image
-            src="/images/portfolio/ims.png"
+            src="/images/portfolio/ims.jpg"
             alt="Sunny Software workspace and healthcare platform"
             fill
             quality={95}
@@ -51,7 +51,7 @@ export function ContactForm() {
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            viewport={VIEWPORT_ONCE}
             transition={{ duration: 0.8, ease: 'easeOut' }}
           >
             <div className="text-center mb-8 sm:mb-10">

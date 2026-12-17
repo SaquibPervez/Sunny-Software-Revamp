@@ -125,7 +125,7 @@ export function Projects() {
 
           {/* CENTER: THE PILL */}
           <div className="md:col-span-4 flex justify-center relative group">
-            <div className="relative w-[160px] h-[270px] sm:w-[195px] sm:h-[360px] md:w-[220px] md:h-[490px] overflow-hidden rounded-full rotate-[20deg] border border-white/10 shadow-2xl bg-[#1a1a1a]">
+            <div className="relative w-[140px] h-[280px] sm:w-[170px] sm:h-[370px] md:w-[190px] md:h-[510px] overflow-hidden rounded-full rotate-[20deg] border border-white/10 shadow-2xl bg-[#1a1a1a]">
               {items.map((item, index) => (
                 <ProjectImage
                   key={item.id}

@@ -14,6 +14,7 @@ export const siteConfig = {
   },
   navLinks: [
     { label: "The Company", href: "/#agency" },
+    { label: "About Us", href: "/about-us" },
     { label: "Core Capabilities", href: "/#capabilities" },
     { label: "Signature Works", href: "/#works" },
     { label: "Client Reviews", href: "/#reviews" },
@@ -26,7 +27,7 @@ export const siteConfig = {
     { label: "Client Reviews", href: "/#reviews" },
   ],
   footerCompanyLinks: [
-    { label: "About Us", href: "https://sunnysoftwareinc.com/about-us" },
+    { label: "About Us", href: "/about-us" },
     { label: "Healthcare", href: "https://sunnysoftwareinc.com/healthcare-solutions" },
     { label: "Contact", href: "/#contact" },
   ],

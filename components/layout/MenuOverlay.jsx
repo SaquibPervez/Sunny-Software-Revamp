@@ -158,7 +158,7 @@ export function MenuOverlay({ onClose }) {
               <Link
                 href={item.href}
                 onClick={(e) => handleNavigate(e, item.href)}
-                className="block text-4xl sm:text-6xl lg:text-[4.8rem] font-normal tracking-wider group-hover:italic font-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white rounded"
+                className="block text-4xl sm:text-6xl lg:text-[4.8rem] font-normal tracking-wider font-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white rounded"
               >
                 {item.label}
               </Link>

@@ -1,14 +1,16 @@
 export const homeCopy = {
   hero: {
-    lineStart: "We Build Digital",
-    lineMiddle: "Experiences where Technology",
-    lineEnd: "meets Web",
-    leftPillImage: "/images/portfolio/webcroz.jpg",
-    leftPillAlt: "Webcroz digital platform mockup",
-    rightPillImage: "/images/portfolio/skillseval.jpg",
-    rightPillAlt: "Skillseval.ai intelligent recruitment mockup",
+    lineStart: "Technology for",
+    lineMiddle: "Smarter",
+    lineEnd: "Business Operations",
+    leftPillImage: "/images/portfolio/truecare.jpg",
+    leftPillAlt: "TrueCare National healthcare analytics",
+    rightPillImage: "/images/portfolio/mealvero.jpg",
+    rightPillAlt: "Mealvero food delivery platform",
     subheadline:
-      "Transforming complex challenges into elegant, scalable AI and web solutions.",
+      "We help BPOs and contact centers modernize operations through custom software, AI-powered automation, integrations, and analytics.",
+    ctaPrimary: "Discuss Your Project",
+    ctaSecondary: "Explore Our Solutions",
   },
   loader: {
     leftImages: [
@@ -17,7 +19,7 @@ export const homeCopy = {
       { src: "/images/portfolio/truecare.jpg", alt: "TrueCare National healthcare analytics" },
     ],
     rightImages: [
-      { src: "/images/portfolio/ims.png", alt: "Interactive Med Systems telemedicine" },
+      { src: "/images/portfolio/ims.jpg", alt: "Interactive Med Systems telemedicine" },
       { src: "/images/portfolio/pocket-perfume.jpg", alt: "Pocket Perfume digital storefront" },
       { src: "/images/portfolio/mealvero.jpg", alt: "Mealvero food delivery platform" },
     ],
@@ -57,7 +59,7 @@ export const homeCopy = {
       { src: "/images/portfolio/webcroz.jpg", alt: "Webcroz IT solutions mockup", angle: 0 },
       { src: "/images/portfolio/skillseval.jpg", alt: "Skillseval.ai platform mockup", angle: 60 },
       { src: "/images/portfolio/truecare.jpg", alt: "TrueCare National healthcare portal", angle: 120 },
-      { src: "/images/portfolio/ims.png", alt: "Interactive Med Systems platform", angle: 180 },
+      { src: "/images/portfolio/ims.jpg", alt: "Interactive Med Systems platform", angle: 180 },
       { src: "/images/portfolio/pocket-perfume.jpg", alt: "Pocket Perfume e-commerce", angle: 240 },
       { src: "/images/portfolio/mealvero.jpg", alt: "Mealvero delivery platform", angle: 300 },
     ],

@@ -26,7 +26,7 @@ export const portfolioProjects = [
     description:
       "A scalable telemedicine platform connecting patients, doctors, call centers, and pharmacies with HIPAA-ready real-time communication tools.",
     tags: ["Scalable Architecture", "Telemedicine UI", "Real-Time Comms"],
-    image: "/images/portfolio/ims.png",
+    image: "/images/portfolio/ims.jpg",
     href: "https://sunnysoftwareinc.com/healthcare-solutions",
   },
   {
